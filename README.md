@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/moddeore/LeetCode-Pratice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/moddeore/LeetCode-Pratice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/moddeore/LeetCode-Pratice/tree/master/0035-search-insert-position) |
+| [0046-permutations](https://github.com/moddeore/LeetCode-Pratice/tree/master/0046-permutations) |
 | [0056-merge-intervals](https://github.com/moddeore/LeetCode-Pratice/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/moddeore/LeetCode-Pratice/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/moddeore/LeetCode-Pratice/tree/master/0066-plus-one) |
@@ -511,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/moddeore/LeetCode-Pratice/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/moddeore/LeetCode-Pratice/tree/master/0046-permutations) |
 | [0301-remove-invalid-parentheses](https://github.com/moddeore/LeetCode-Pratice/tree/master/0301-remove-invalid-parentheses) |
 ## Euclidean Algorithm
 |  |
