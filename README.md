@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/moddeore/LeetCode-Pratice/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/moddeore/LeetCode-Pratice/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/moddeore/LeetCode-Pratice/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/moddeore/LeetCode-Pratice/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/moddeore/LeetCode-Pratice/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/moddeore/LeetCode-Pratice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/moddeore/LeetCode-Pratice/tree/master/0628-maximum-product-of-three-numbers) |
@@ -400,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/moddeore/LeetCode-Pratice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/moddeore/LeetCode-Pratice/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/moddeore/LeetCode-Pratice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/moddeore/LeetCode-Pratice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/moddeore/LeetCode-Pratice/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -602,4 +604,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/moddeore/LeetCode-Pratice/tree/master/0319-bulb-switcher) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/moddeore/LeetCode-Pratice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
